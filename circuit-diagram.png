@@ -1,0 +1,6 @@
+#include<stdio.h>
+
+int main() {
+    printf("Dose Guardian Project");
+    return 0;
+}
